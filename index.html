@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Monarch Fashion House</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background-color: #f9f6f2;
+      color: #3e1f47;
+    }
+
+    header {
+      background-color: #3e1f47;
+      color: #f9f6f2;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      background-color: #d4af37;
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: #3e1f47;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    marquee {
+      background-color: #3e1f47;
+      color: #f9f6f2;
+      padding: 8px;
+      font-style: italic;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(to bottom, #f9f6f2, #f1e3d3);
+    }
+
+    .hero h2 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+      color: #5e3c58;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .product {
+      background: #fff;
+      border: 2px solid #d4af37;
+      border-radius: 12px;
+      text-align: center;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .product img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .product h3 {
+      color: #3e1f47;
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #3e1f47;
+      color: #f9f6f2;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>👑 The Monarch Fashion House</h1>
+    <p>Elegance Reimagined — Where Style Meets Royalty</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="board.html">About Us</a>
+    <a href="product.html">Products</a>
+    <a href="event.html">Events</a>
+    <a href="inquire.html">Inquiries</a>
+  </nav>
+
+  <marquee behavior="scroll" direction="left">Welcome to The Monarch Fashion House — Redefining Royal Elegance in Every Stitch 👑</marquee>
+
+  <section class="hero">
+    <h2>Welcome to The Monarch</h2>
+    <p>Step into a world where fashion meets royalty. Discover bespoke designs, timeless elegance, and the artistry of true craftsmanship.</p>
+  </section>
+
+  <section class="products">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f" alt="Evening Gown">
+      <h3>Regal Evening Gown</h3>
+      <p>Luxury silk gown with hand-beaded detailing — fit for a queen.</p>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1520975918318-3e8e7a23fbb1" alt="Men Suit">
+      <h3>Monarch Men's Suit</h3>
+      <p>Tailored perfection in plum and tan — elegance redefined.</p>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1544441893-675973e31985" alt="Accessories">
+      <h3>Royal Accessories</h3>
+      <p>Complete your look with our luxury handcrafted fashion pieces.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 The Monarch Fashion House | Designed with Grace & Gold</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Monarch | Collections</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #fdfbf7;
+      color: #3e1f47;
+    }
+
+    header {
+      background-color: #3e1f47;
+      color: #fdfbf7;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #d4af37;
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: #3e1f47;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    marquee {
+      background-color: #3e1f47;
+      color: #fdfbf7;
+      padding: 8px;
+      font-style: italic;
+    }
+
+    .intro {
+      text-align: center;
+      padding: 60px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .intro h2 {
+      font-size: 2.4em;
+      color: #3e1f47;
+      margin-bottom: 10px;
+    }
+
+    .intro p {
+      color: #5e3c58;
+      font-size: 1.1em;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .item {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .item:hover {
+      transform: translateY(-5px);
+    }
+
+    .item img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+    }
+
+    .item h3 {
+      color: #3e1f47;
+      margin-top: 10px;
+    }
+
+    .item p {
+      color: #5e3c58;
+      font-size: 0.95em;
+      padding: 0 10px 15px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #d4af37;
+      color: #3e1f47;
+      padding: 8px 16px;
+      border-radius: 5px;
+      text-decoration: none;
+      margin-bottom: 15px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #3e1f47;
+      color: #fdfbf7;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #3e1f47;
+      color: #fdfbf7;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>👑 The Monarch Collections</h1>
+    <p>Every design, a masterpiece of elegance and culture.</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="board.html">About Us</a>
+    <a href="product.html">Products</a>
+    <a href="event.html">Events</a>
+    <a href="inquire.html">Inquiries</a>
+  </nav>
+
+  <marquee behavior="scroll" direction="left">Discover the Monarch Fall/Winter Collection | Launching November 30 👑</marquee>
+
+  <section class="intro">
+    <h2>Our Signature Pieces</h2>
+    <p>
+      The Monarch’s fashion collections combine timeless design, African heritage, and modern sophistication.  
+      From haute couture gowns to tailored menswear, each creation defines royalty in motion.
+    </p>
+  </section>
+
+  <section class="gallery">
+    <div class="item">
+      <img src="images/product1.jpg" alt="Royal Blazer">
+      <h3>Royal Blazer</h3>
+      <p>Plum velvet blazer with intricate gold embroidery, designed for confident kings.</p>
+      <a href="#" class="btn">View Details</a>
+    </div>
+
+    <div class="item">
+      <img src="images/product2.jpg" alt="Ankara Gown">
+      <h3>Ankara Majesty Gown</h3>
+      <p>Golden tan gown made with premium Ankara prints, perfect for galas and ceremonies.</p>
+      <a href="#" class="btn">View Details</a>
+    </div>
+
+    <div class="item">
+      <img src="images/product3.jpg" alt="Crown Sneakers">
+      <h3>Crown Sneakers</h3>
+      <p>Where street meets luxury. Handcrafted cream sneakers with gold lace trims.</p>
+      <a href="#" class="btn">View Details</a>
+    </div>
+
+    <div class="item">
+      <img src="images/product4.jpg" alt="Queen's Robe">
+      <h3>The Queen’s Robe</h3>
+      <p>A flowing plum robe adorned with royal motifs — statement of elegance.</p>
+      <a href="#" class="btn">View Details</a>
+    </div>
+
+    <div class="item">
+      <img src="images/product5.jpg" alt="Golden Heritage Suit">
+      <h3>Golden Heritage Suit</h3>
+      <p>Modern cut suit that bridges African pride and Western refinement.</p>
+      <a href="#" class="btn">View Details</a>
+    </div>
+
+    <div class="item">
+      <img src="images/product6.jpg" alt="Ivory Ensemble">
+      <h3>Ivory Ensemble</h3>
+      <p>Minimalist cream design made from natural silk blends for premium comfort.</p>
+      <a href="#" class="btn">View Details</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 The Monarch Fashion House. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
